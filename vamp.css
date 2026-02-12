@@ -21,20 +21,20 @@
 ============================================================ */
 
 :root {
-  --bg-black: #050307;
-  --bg-panel: #0b070d;
-  --bg-card: #0f0b14;
+  --bg-black: #1a1a2e;
+  --bg-panel: #16213e;
+  --bg-card: #0f3460;
 
-  --red-main: #c0002f;
-  --red-glow: rgba(200, 0, 50, 0.7);
-  --red-soft: rgba(200, 0, 50, 0.25);
+  --purple-main: #533483;
+  --purple-glow: rgba(83, 52, 131, 0.7);
+  --purple-soft: rgba(83, 52, 131, 0.25);
 
-  --grey-text: #e0d8df;
-  --grey-muted: #a39aa3;
-  --grey-dim: #6d6770;
+  --white-main: #ffffff;
+  --white-muted: #f8f9fa;
+  --white-dim: #e9ecef;
 
   --border-dark: rgba(255,255,255,0.06);
-  --border-red: rgba(200,0,50,0.35);
+  --border-purple: rgba(83,52,131,0.35);
   --green: #7bed9f;
   --neon-green: rgba(120, 255, 140, 0.18);
 }
